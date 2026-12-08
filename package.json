@@ -1,0 +1,38 @@
+{
+  "name": "eg-invoice",
+  "version": "1.0.0",
+  "description": "Build an Egyptian invoice from a JSON file: line items, 14% VAT, the amount in Arabic words, EGP formatting, and a print-ready HTML page. Built on arab-dev-mcp.",
+  "license": "MIT",
+  "author": "Yahia Reda",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "eg-invoice": "./bin/eg-invoice.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/eg-invoice.js examples/invoice.json --out /tmp/invoice.html"
+  },
+  "keywords": [
+    "invoice",
+    "egypt",
+    "vat",
+    "egp",
+    "arabic",
+    "tafqeet",
+    "cli",
+    "arab-dev-mcp"
+  ],
+  "dependencies": {
+    "arab-dev-mcp": "github:yahia-dex/arab-dev-mcp"
+  }
+}
