@@ -2,6 +2,8 @@
 
 A command-line invoice builder for Egypt. Give it a JSON file, get a print-ready A4 page: line items, the taxable base, 14% VAT, the total in Egyptian pounds, and the amount written out in Arabic the way an invoice has to write it.
 
+This is an invoice template and VAT calculator, not an Egyptian Tax Authority e-invoice integration or a compliance guarantee.
+
 Built on [`arab-dev-mcp`](https://github.com/yahia-dex/arab-dev-mcp): `eg_vat` does the tax, `egp_format` formats the pounds, `arabic_number_words` writes the amount in words, `eg_date_format` gives the Arabic and Hijri dates, `arabic_pluralize` counts the lines.
 
 ![The invoice page](docs/screenshot.png)
@@ -37,7 +39,7 @@ eg-invoice · فاتورة INV-2026-014
   written   invoice.html
 ```
 
-Open `invoice.html` and print it, or turn it into a PDF with anything that prints (`Ctrl+P` → Save as PDF gives one A4 page).
+Open `invoice.html` and print it, or turn it into a PDF with anything that prints (`Ctrl+P` → Save as PDF gives one A4 page). Check the applicable tax treatment for each real transaction.
 
 ## The invoice file
 
